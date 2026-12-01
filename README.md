@@ -1,10 +1,10 @@
 eBay Social Media Engagement Analysis
 
-Project Overview
+**Project Overview**
 
 This university group project explored eBay's social media engagement to understand how audiences interacted with its content. The analysis examined engagement measures such as likes, comments, shares and reactions to identify patterns and develop recommendations.
 
-Project Objectives
+**Project Objectives**
 
 Explore social media engagement patterns.
 
@@ -16,9 +16,9 @@ Develop recommendations based on the analysis.
 
 Tools and Techniques
 
-Tool: R
+**Tool:** R
 
-Statistical techniques:
+**Statistical techniques:**
 
 Descriptive statistics
 
@@ -30,7 +30,7 @@ Analysis of Variance (ANOVA)
 
 Data visualisation
 
-My Individual Contribution
+**My Individual Contribution**
 
 As a group member, I contributed to the analytical work and presentation preparation.
 
@@ -44,15 +44,15 @@ Interpreted the analytical results.
 
 Contributed to preparing the final PowerPoint presentation.
 
-Key Learning
+**Key Learning**
 
 This project strengthened my practical understanding of data preparation, statistical analysis using R, interpreting results and communicating insights through data analysis.
 
-Project Presentation
+**Project Presentation**
 
 The project presentation is included as a supporting document, subject to permission to share the university group assignment publicly.
 
-Academic Context
+**Academic Context**
 
 Master of Business Analytics – The University of Western Australia (UWA)
 
