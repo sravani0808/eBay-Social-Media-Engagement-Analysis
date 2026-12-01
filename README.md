@@ -16,7 +16,7 @@ Develop recommendations based on the analysis.
 
 Tools and Techniques
 
-**Tool:** R
+**Tool:** R 
 
 **Statistical techniques:**
 
