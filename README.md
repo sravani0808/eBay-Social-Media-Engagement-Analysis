@@ -1,23 +1,59 @@
 eBay Social Media Engagement Analysis
 
-Project type: Group University Project
-Tools: R, PowerPoint
-Focus: Social Media Analytics, Statistical Analysis and Data Visualisation
-
 Project Overview
 
-Analysed eBay's social media engagement data to understand audience interactions and identify patterns in likes, comments, shares and reactions. The project applied statistical techniques to explore engagement trends and support recommendations for improving social media performance.
+This university group project explored eBay's social media engagement to understand how audiences interacted with its content. The analysis examined engagement measures such as likes, comments, shares and reactions to identify patterns and develop recommendations.
 
-My Contribution
+Project Objectives
 
-Cleaned and prepared the dataset for statistical analysis.
+Explore social media engagement patterns.
 
-Used R to conduct descriptive statistical analysis and explore engagement patterns.
+Examine relationships between different engagement measures.
 
-Independently performed correlation, regression and ANOVA analyses to examine relationships and differences in social media engagement.
+Compare engagement results using statistical techniques.
 
-Interpreted analytical results and contributed to the preparation of the final PowerPoint presentation.
+Develop recommendations based on the analysis.
+
+Tools and Techniques
+
+Tool: R
+
+Statistical techniques:
+
+Descriptive statistics
+
+Correlation analysis
+
+Regression analysis
+
+Analysis of Variance (ANOVA)
+
+Data visualisation
+
+My Individual Contribution
+
+As a group member, I contributed to the analytical work and presentation preparation.
+
+Cleaned and prepared the data for analysis.
+
+Conducted statistical analysis using R.
+
+Performed correlation, regression and ANOVA analyses.
+
+Interpreted the analytical results.
+
+Contributed to preparing the final PowerPoint presentation.
 
 Key Learning
 
-Developed practical skills in data cleaning, statistical analysis using R, interpretation of results and communicating analytical findings through a presentation.
+This project strengthened my practical understanding of data preparation, statistical analysis using R, interpreting results and communicating insights through data analysis.
+
+Project Presentation
+
+The project presentation is included as a supporting document, subject to permission to share the university group assignment publicly.
+
+Academic Context
+
+Master of Business Analytics – The University of Western Australia (UWA)
+
+This was a group university project. The contribution described above reflects my individual involvement.
