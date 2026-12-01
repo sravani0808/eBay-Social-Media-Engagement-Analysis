@@ -10,14 +10,14 @@ Analysed eBay's social media engagement data to understand audience interactions
 
 My Contribution
 
-Assisted with data cleaning and preparation to make the dataset suitable for analysis.
+Cleaned and prepared the dataset for statistical analysis.
 
-Conducted statistical analysis using R to explore social media engagement patterns.
+Used R to conduct descriptive statistical analysis and explore engagement patterns.
 
-Applied analytical techniques, including descriptive statistics, correlation, regression and ANOVA, as part of the group analysis.
+Independently performed correlation, regression and ANOVA analyses to examine relationships and differences in social media engagement.
 
-Interpreted analytical findings and contributed to the preparation of the final PowerPoint presentation.
+Interpreted analytical results and contributed to the preparation of the final PowerPoint presentation.
 
 Key Learning
 
-Gained practical experience in preparing social media data, applying statistical methods in R, interpreting analytical results and communicating findings through a presentation.
+Developed practical skills in data cleaning, statistical analysis using R, interpretation of results and communicating analytical findings through a presentation.
