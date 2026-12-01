@@ -1,4 +1,4 @@
-eBay Social Media Engagement Analysis
+**eBay Social Media Engagement Analysis**
 
 **Project Overview**
 
